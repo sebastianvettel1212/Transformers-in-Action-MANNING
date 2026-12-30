@@ -48,31 +48,7 @@ Seluruh **10 notebook (`46/46` sel kode)** telah dieksekusi dan diverifikasi den
 └── README.md
 ```
 
----
 
-## Cara Menjalankan Ulang Notebook
-
-### Opsi 1: Google Colab (Direkomendasikan — GPU T4 Gratis)
-1. Buka [Google Colab](https://colab.research.google.com/).
-2. Pilih **File → Open notebook → GitHub** lalu masukkan URL repositori ini:
-   `https://github.com/sebastianvettel1212/Transformers-in-Action-MANNING`
-3. Pilih **Runtime → Change runtime type → Hardware accelerator: `T4 GPU` → Save**.
-4. Klik **Runtime → Run all** (seluruh pustaka diinstal otomatis di sel pertama dan semua model Hugging Face bersifat terbuka tanpa memerlukan token autentikasi).
-
-### Opsi 2: Lingkungan Lokal
-```bash
-git clone https://github.com/sebastianvettel1212/Transformers-in-Action-MANNING.git
-cd Transformers-in-Action-MANNING
-
-python -m venv .venv
-# Windows (PowerShell):
-.\.venv\Scripts\Activate.ps1
-# macOS / Linux:
-source .venv/bin/activate
-
-pip install -r requirements.txt
-jupyter notebook
-```
 
 ---
 
